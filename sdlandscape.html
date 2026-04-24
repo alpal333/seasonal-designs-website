@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Seasonal Designs Landscaping</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Montserrat',sans-serif;
+background:#0f0f0f;
+color:#fff;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:0 60px;
+height:80px;
+position:fixed;
+top:0;
+width:100%;
+background:rgba(0,0,0,0.95);
+z-index:1000;
+}
+
+.logo{
+font-weight:700;
+color:#b22222;
+font-size:20px;
+}
+
+.nav-links a{
+margin-left:25px;
+text-decoration:none;
+color:#fff;
+font-weight:500;
+transition:0.3s;
+}
+
+.nav-links a:hover{
+color:#b22222;
+}
+
+.social-icons a{
+margin-left:15px;
+font-size:18px;
+text-decoration:none;
+color:#fff;
+}
+
+/* HERO */
+
+.hero{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+gap:40px;
+padding-top:80px;
+text-align:center;
+}
+
+.image-row{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.floating{
+width:220px;
+height:220px;
+border-radius:15px;
+background-size:cover;
+background-position:center;
+}
+
+.floating1{background-image:url("opener1.jpeg");}
+.floating2{background-image:url("opener2.jpeg");}
+.floating3{background-image:url("opener3.jpeg");}
+.floating4{background-image:url("opener4.jpeg");}
+.floating5{background-image:url("opener5.jpeg");}
+.floating6{background-image:url("opener6.jpeg");}
+.floating7{background-image:url("opener7.jpeg");}
+.floating8{background-image:url("opener8.jpeg");}
+
+.hero-logo{
+width:420px;
+max-width:90%;
+}
+
+/* SECTIONS */
+
+.section{
+padding:120px 60px;
+text-align:center;
+}
+
+/* SERVICES */
+
+.services{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:40px;
+margin-top:60px;
+}
+
+.flip-card{
+width:300px;
+height:240px;
+perspective:1000px;
+}
+
+.flip-card-inner{
+width:100%;
+height:100%;
+position:relative;
+transform-style:preserve-3d;
+transition:transform 0.8s;
+}
+
+.flip-card:hover .flip-card-inner{
+transform:rotateY(180deg);
+}
+
+.flip-card-front,
+.flip-card-back{
+position:absolute;
+width:100%;
+height:100%;
+border-radius:12px;
+backface-visibility:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.flip-card-front{
+background-size:cover;
+background-position:center;
+}
+
+.flip-card-front h3{
+background:rgba(0,0,0,0.6);
+padding:10px 20px;
+border-radius:6px;
+font-size:22px;
+}
+
+.flip-card-back{
+background:#fff;
+color:#000;
+transform:rotateY(180deg);
+padding:20px;
+}
+
+.flip-card-back ul{
+text-align:left;
+}
+
+/* GALLERY */
+
+.before-after{
+display:flex;
+flex-direction:column;
+gap:50px;
+margin-top:60px;
+}
+
+.pair{
+display:flex;
+gap:20px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.pair img{
+width:420px;
+border-radius:10px;
+}
+
+/* CONTACT */
+
+#contact{
+padding:120px 60px;
+display:flex;
+justify-content:center;
+gap:80px;
+flex-wrap:wrap;
+background:#111;
+}
+
+.contact-info{
+max-width:400px;
+}
+
+.contact-info h2{
+font-size:32px;
+margin-bottom:20px;
+color:#b22222;
+}
+
+.contact-info a{
+color:#fff;
+text-decoration:none;
+}
+
+.contact-form{
+background:#0f0f0f;
+padding:30px;
+border-radius:10px;
+width:350px;
+}
+
+.contact-form input,
+.contact-form textarea{
+width:100%;
+padding:12px;
+margin-bottom:10px;
+border-radius:6px;
+border:1px solid #333;
+background:#111;
+color:#fff;
+}
+
+.contact-form button{
+width:100%;
+padding:12px;
+background:#b22222;
+border:none;
+border-radius:6px;
+font-weight:700;
+cursor:pointer;
+}
+
+footer{
+text-align:center;
+padding:40px;
+background:#0a0a0a;
+margin-top:80px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+
+<nav>
+
+<div class="logo">Seasonal Designs Landscaping</div>
+
+<div class="nav-links">
+<a href="#hero">Home</a>
+<a href="#services">Services</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</div>
+
+<div class="social-icons">
+<a href="https://facebook.com/YOURPAGE" target="_blank">📘</a>
+<a href="https://instagram.com/YOURPAGE" target="_blank">📷</a>
+</div>
+
+</nav>
+
+<!-- HERO -->
+
+<section id="hero" class="hero">
+
+<div class="image-row">
+<div class="floating floating1"></div>
+<div class="floating floating2"></div>
+<div class="floating floating3"></div>
+<div class="floating floating4"></div>
+</div>
+
+<img src="logo opener.jpeg" class="hero-logo">
+
+<div class="image-row">
+<div class="floating floating5"></div>
+<div class="floating floating6"></div>
+<div class="floating floating7"></div>
+<div class="floating floating8"></div>
+</div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section id="services" class="section">
+
+<h2>Our Services</h2>
+
+<div class="services">
+
+<!-- Maintenance -->
+
+<div class="flip-card">
+<div class="flip-card-inner">
+
+<div class="flip-card-front" style="background-image:url('opener2.jpeg')">
+<h3>Maintenance</h3>
+</div>
+
+<div class="flip-card-back">
+<ul>
+<li>Full service maintenance</li>
+<li>Commercial grounds maintenance</li>
+<li>Fertilization</li>
+<li>Irrigation repairs</li>
+</ul>
+</div>
+
+</div>
+</div>
+
+<!-- Installation -->
+
+<div class="flip-card">
+<div class="flip-card-inner">
+
+<div class="flip-card-front" style="background-image:url('opener1.jpeg')">
+<h3>Installation</h3>
+</div>
+
+<div class="flip-card-back">
+<ul>
+<li>Trees and shrubs</li>
+<li>Sod installation</li>
+<li>Irrigation</li>
+<li>Mulch</li>
+<li>Grading</li>
+<li>Drainage Solutions</li>
+</ul>
+</div>
+
+</div>
+</div>
+
+<!-- Fencing -->
+
+<div class="flip-card">
+<div class="flip-card-inner">
+
+<div class="flip-card-front" style="background-image:url('fence.jpg')">
+<h3>Fencing</h3>
+</div>
+
+<div class="flip-card-back">
+<ul>
+<li>Four board fencing</li>
+<li>All types of wood fencing</li>
+<li>With or without wire</li>
+</ul>
+</div>
+
+</div>
+</div>
+
+<!-- Hardscapes -->
+
+<div class="flip-card">
+<div class="flip-card-inner">
+
+<div class="flip-card-front" style="background-image:url('hardscape.jpeg')">
+<h3>Hardscapes</h3>
+</div>
+
+<div class="flip-card-back">
+<ul>
+<li>Retaining walls</li>
+<li>Stone steps</li>
+<li>Paver patios</li>
+<li>Walkways</li>
+</ul>
+</div>
+
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section id="gallery" class="section">
+
+<h2>Before & After</h2>
+
+<br>
+
+<a href="fullgallery.html" style="color:#b22222;">See Full Gallery →</a>
+
+<div class="before-after">
+
+<div class="pair">
+<img src="before1.jpeg">
+<img src="opener4.jpeg">
+</div>
+
+<div class="pair">
+<img src="before.jpeg">
+<img src="after.jpeg">
+</div>
+
+<div class="pair">
+  <img src="before3.jpeg">
+  <img src="opener2.jpeg">
+</div>
+
+<div class="pair">
+  <img src="before4.jpeg">
+  <img src="after4.jpeg">
+</div>
+
+<div class="pair">
+  <img src="before5.jpeg">
+  <img src="opener7.jpeg">
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<div class="contact-info">
+
+<h2>Contact Us</h2>
+
+<p>Call us:</p>
+<a href="tel:7706392550">770-639-2550</a>
+
+<br><br>
+
+<p>Follow us:</p>
+
+<a href="https://facebook.com/YOURPAGE">Facebook</a><br>
+<a href="https://instagram.com/YOURPAGE">Instagram</a>
+
+</div>
+
+<form class="contact-form">
+
+<input type="text" placeholder="Name">
+
+<input type="email" placeholder="Email">
+
+<textarea rows="5" placeholder="Message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</section>
+
+<footer>
+
+© 2026 Seasonal Designs Landscaping
+
+</footer>
+
+</body>
+</html>
